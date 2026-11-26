@@ -1,0 +1,2410 @@
+{
+  "components": [
+    {
+      "bom-ref": "pkg:npm/%40electron/get@2.0.3?package-id=f06ee67990db41ca",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "@electron/get",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/%40electron/get@2.0.3",
+      "type": "library",
+      "version": "2.0.3"
+    },
+    {
+      "bom-ref": "pkg:npm/%40sindresorhus/is@4.6.0?package-id=e6ed2c2850cc8587",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "@sindresorhus/is",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/%40sindresorhus/is@4.6.0",
+      "type": "library",
+      "version": "4.6.0"
+    },
+    {
+      "bom-ref": "pkg:npm/%40szmarczak/http-timer@4.0.6?package-id=2893bf5aeab986c5",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "@szmarczak/http-timer",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/%40szmarczak/http-timer@4.0.6",
+      "type": "library",
+      "version": "4.0.6"
+    },
+    {
+      "bom-ref": "pkg:npm/%40types/cacheable-request@6.0.3?package-id=810dbe058ecb766b",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "@types/cacheable-request",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/%40types/cacheable-request@6.0.3",
+      "type": "library",
+      "version": "6.0.3"
+    },
+    {
+      "bom-ref": "pkg:npm/%40types/http-cache-semantics@4.0.2?package-id=32c49fc3d745bd3b",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        }
+      ],
+      "name": "@types/http-cache-semantics",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/%40types/http-cache-semantics@4.0.2",
+      "type": "library",
+      "version": "4.0.2"
+    },
+    {
+      "bom-ref": "pkg:npm/%40types/keyv@3.1.4?package-id=5d07817d8eae017a",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "@types/keyv",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/%40types/keyv@3.1.4",
+      "type": "library",
+      "version": "3.1.4"
+    },
+    {
+      "bom-ref": "pkg:npm/%40types/node@16.18.57?package-id=57fe059d57972423",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ],
+      "name": "@types/node",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/%40types/node@16.18.57",
+      "type": "library",
+      "version": "16.18.57"
+    },
+    {
+      "bom-ref": "pkg:npm/%40types/responselike@1.0.1?package-id=342d11becea1a4cd",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "@types/responselike",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/%40types/responselike@1.0.1",
+      "type": "library",
+      "version": "1.0.1"
+    },
+    {
+      "bom-ref": "pkg:npm/%40types/yauzl@2.10.1?package-id=8758e9686d722fc8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "@types/yauzl",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/%40types/yauzl@2.10.1",
+      "type": "library",
+      "version": "2.10.1"
+    },
+    {
+      "bom-ref": "pkg:npm/boolean@3.2.0?package-id=d693200a0f9b1d51",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "boolean",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/boolean@3.2.0",
+      "type": "library",
+      "version": "3.2.0"
+    },
+    {
+      "bom-ref": "pkg:npm/buffer-crc32@0.2.13?package-id=52e009233b77d161",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "buffer-crc32",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/buffer-crc32@0.2.13",
+      "type": "library",
+      "version": "0.2.13"
+    },
+    {
+      "bom-ref": "pkg:npm/cacheable-lookup@5.0.4?package-id=3619721d24070e96",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "cacheable-lookup",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/cacheable-lookup@5.0.4",
+      "type": "library",
+      "version": "5.0.4"
+    },
+    {
+      "bom-ref": "pkg:npm/cacheable-request@7.0.4?package-id=4185c05f85c00f09",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "cacheable-request",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/cacheable-request@7.0.4",
+      "type": "library",
+      "version": "7.0.4"
+    },
+    {
+      "bom-ref": "pkg:pypi/certifi@2022.12.7?package-id=18e0340d0d92acb1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MPL-2.0"
+          }
+        }
+      ],
+      "name": "certifi",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/python/requirements.txt"
+        }
+      ],
+      "purl": "pkg:pypi/certifi@2022.12.7",
+      "type": "library",
+      "version": "2022.12.7"
+    },
+    {
+      "bom-ref": "pkg:pypi/charset-normalizer@3.1.0?package-id=e4297d45ff98e259",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "charset-normalizer",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/python/requirements.txt"
+        }
+      ],
+      "purl": "pkg:pypi/charset-normalizer@3.1.0",
+      "type": "library",
+      "version": "3.1.0"
+    },
+    {
+      "bom-ref": "pkg:pypi/click@7.1.2?package-id=e18988236758afd5",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "click",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/python/requirements.txt"
+        }
+      ],
+      "purl": "pkg:pypi/click@7.1.2",
+      "type": "library",
+      "version": "7.1.2"
+    },
+    {
+      "bom-ref": "pkg:npm/clone-response@1.0.3?package-id=0113223125ac9d90",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "clone-response",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/clone-response@1.0.3",
+      "type": "library",
+      "version": "1.0.3"
+    },
+    {
+      "bom-ref": "pkg:npm/debug@4.3.4?package-id=a4e4575f9d22de8e",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "debug",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/debug@4.3.4",
+      "type": "library",
+      "version": "4.3.4"
+    },
+    {
+      "bom-ref": "pkg:npm/decompress-response@6.0.0?package-id=b716747bc518e9e0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "decompress-response",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/decompress-response@6.0.0",
+      "type": "library",
+      "version": "6.0.0"
+    },
+    {
+      "bom-ref": "pkg:npm/defer-to-connect@2.0.1?package-id=6661987177afe50a",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "defer-to-connect",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/defer-to-connect@2.0.1",
+      "type": "library",
+      "version": "2.0.1"
+    },
+    {
+      "bom-ref": "pkg:npm/define-data-property@1.1.0?package-id=85a5d1ea9c34bc72",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "define-data-property",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/define-data-property@1.1.0",
+      "type": "library",
+      "version": "1.1.0"
+    },
+    {
+      "bom-ref": "pkg:npm/define-properties@1.2.1?package-id=309a39c729d9bea7",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "define-properties",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/define-properties@1.2.1",
+      "type": "library",
+      "version": "1.2.1"
+    },
+    {
+      "bom-ref": "pkg:npm/detect-node@2.1.0?package-id=f797522ee761ce30",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "detect-node",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/detect-node@2.1.0",
+      "type": "library",
+      "version": "2.1.0"
+    },
+    {
+      "bom-ref": "pkg:npm/electron@22.0.0?package-id=4cae2c8704bb834f",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "electron",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/electron@22.0.0",
+      "type": "library",
+      "version": "22.0.0"
+    },
+    {
+      "bom-ref": "pkg:npm/electron-windows-sample@1.0.1?package-id=9880292b04138b7c",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "electron-windows-sample",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/electron-windows-sample@1.0.1",
+      "type": "library",
+      "version": "1.0.1"
+    },
+    {
+      "bom-ref": "pkg:npm/end-of-stream@1.4.4?package-id=838baba6f6412a63",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "end-of-stream",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/end-of-stream@1.4.4",
+      "type": "library",
+      "version": "1.4.4"
+    },
+    {
+      "bom-ref": "pkg:npm/env-paths@2.2.1?package-id=54a438563819563f",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "env-paths",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/env-paths@2.2.1",
+      "type": "library",
+      "version": "2.2.1"
+    },
+    {
+      "bom-ref": "pkg:npm/es6-error@4.1.1?package-id=fecf9fc65149bd91",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "es6-error",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/es6-error@4.1.1",
+      "type": "library",
+      "version": "4.1.1"
+    },
+    {
+      "bom-ref": "pkg:npm/escape-string-regexp@4.0.0?package-id=d430f62ef6caa676",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "escape-string-regexp",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/escape-string-regexp@4.0.0",
+      "type": "library",
+      "version": "4.0.0"
+    },
+    {
+      "bom-ref": "pkg:npm/extract-zip@2.0.1?package-id=a9c4798828e0b148",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        }
+      ],
+      "name": "extract-zip",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/extract-zip@2.0.1",
+      "type": "library",
+      "version": "2.0.1"
+    },
+    {
+      "bom-ref": "pkg:pypi/falcon@3.1.3?package-id=c01dc78f74e77f9b",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "falcon",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/python/requirements.txt"
+        }
+      ],
+      "purl": "pkg:pypi/falcon@3.1.3",
+      "type": "library",
+      "version": "3.1.3"
+    },
+    {
+      "bom-ref": "pkg:npm/fd-slicer@1.1.0?package-id=891e3fd734105d0c",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "fd-slicer",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/fd-slicer@1.1.0",
+      "type": "library",
+      "version": "1.1.0"
+    },
+    {
+      "bom-ref": "pkg:pypi/flask@1.1.4?package-id=856db7161bab90a2",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "flask",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/python/requirements.txt"
+        }
+      ],
+      "purl": "pkg:pypi/flask@1.1.4",
+      "type": "library",
+      "version": "1.1.4"
+    },
+    {
+      "bom-ref": "pkg:npm/fs-extra@8.1.0?package-id=622743c65ca1d2a4",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "fs-extra",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/fs-extra@8.1.0",
+      "type": "library",
+      "version": "8.1.0"
+    },
+    {
+      "bom-ref": "pkg:npm/function-bind@1.1.1?package-id=6f812fcadf4a8fdf",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "function-bind",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/function-bind@1.1.1",
+      "type": "library",
+      "version": "1.1.1"
+    },
+    {
+      "bom-ref": "pkg:npm/get-intrinsic@1.2.1?package-id=e404acc8ad8d3ce8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "get-intrinsic",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/get-intrinsic@1.2.1",
+      "type": "library",
+      "version": "1.2.1"
+    },
+    {
+      "bom-ref": "pkg:npm/get-stream@5.2.0?package-id=c9b444aa79445317",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "get-stream",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/get-stream@5.2.0",
+      "type": "library",
+      "version": "5.2.0"
+    },
+    {
+      "bom-ref": "pkg:npm/global-agent@3.0.0?package-id=df34d6475d9e8a09",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "global-agent",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/global-agent@3.0.0",
+      "type": "library",
+      "version": "3.0.0"
+    },
+    {
+      "bom-ref": "pkg:npm/globalthis@1.0.3?package-id=701fd7eda3a9a897",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "globalthis",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/globalthis@1.0.3",
+      "type": "library",
+      "version": "1.0.3"
+    },
+    {
+      "bom-ref": "pkg:npm/gopd@1.0.1?package-id=7c7395cd689faec8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "gopd",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/gopd@1.0.1",
+      "type": "library",
+      "version": "1.0.1"
+    },
+    {
+      "bom-ref": "pkg:npm/got@11.8.6?package-id=def8ef3e27eddaaa",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "got",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/got@11.8.6",
+      "type": "library",
+      "version": "11.8.6"
+    },
+    {
+      "bom-ref": "pkg:npm/graceful-fs@4.2.11?package-id=c7ab0ba6b2def196",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ],
+      "name": "graceful-fs",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/graceful-fs@4.2.11",
+      "type": "library",
+      "version": "4.2.11"
+    },
+    {
+      "bom-ref": "pkg:npm/has@1.0.4?package-id=fe52522b8f3e06be",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "has",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/has@1.0.4",
+      "type": "library",
+      "version": "1.0.4"
+    },
+    {
+      "bom-ref": "pkg:npm/has-property-descriptors@1.0.0?package-id=0e683007dc167d92",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "has-property-descriptors",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/has-property-descriptors@1.0.0",
+      "type": "library",
+      "version": "1.0.0"
+    },
+    {
+      "bom-ref": "pkg:npm/has-proto@1.0.1?package-id=ba2779a65110f437",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "has-proto",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/has-proto@1.0.1",
+      "type": "library",
+      "version": "1.0.1"
+    },
+    {
+      "bom-ref": "pkg:npm/has-symbols@1.0.3?package-id=b986f0cf42eefe81",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "has-symbols",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/has-symbols@1.0.3",
+      "type": "library",
+      "version": "1.0.3"
+    },
+    {
+      "bom-ref": "pkg:npm/http-cache-semantics@4.1.1?package-id=3850a256cf11875b",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        }
+      ],
+      "name": "http-cache-semantics",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/http-cache-semantics@4.1.1",
+      "type": "library",
+      "version": "4.1.1"
+    },
+    {
+      "bom-ref": "pkg:npm/http2-wrapper@1.0.3?package-id=4f8cc2a13f1c6a66",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "http2-wrapper",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/http2-wrapper@1.0.3",
+      "type": "library",
+      "version": "1.0.3"
+    },
+    {
+      "bom-ref": "pkg:pypi/idna@3.4?package-id=05edb82bcadf4390",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "idna",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/python/requirements.txt"
+        }
+      ],
+      "purl": "pkg:pypi/idna@3.4",
+      "type": "library",
+      "version": "3.4"
+    },
+    {
+      "bom-ref": "pkg:pypi/itsdangerous@1.1.0?package-id=7b6e90884e68b360",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "itsdangerous",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/python/requirements-dev.txt"
+        }
+      ],
+      "purl": "pkg:pypi/itsdangerous@1.1.0",
+      "type": "library",
+      "version": "1.1.0"
+    },
+    {
+      "bom-ref": "pkg:pypi/jinja2@2.11.3?package-id=c090bd781457aa68",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "jinja2",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/python/requirements-dev.txt"
+        }
+      ],
+      "purl": "pkg:pypi/jinja2@2.11.3",
+      "type": "library",
+      "version": "2.11.3"
+    },
+    {
+      "bom-ref": "pkg:npm/json-buffer@3.0.1?package-id=20772748bf5fcf3c",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "json-buffer",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/json-buffer@3.0.1",
+      "type": "library",
+      "version": "3.0.1"
+    },
+    {
+      "bom-ref": "pkg:npm/json-stringify-safe@5.0.1?package-id=ac838405b3ad0466",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ],
+      "name": "json-stringify-safe",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/json-stringify-safe@5.0.1",
+      "type": "library",
+      "version": "5.0.1"
+    },
+    {
+      "bom-ref": "pkg:npm/jsonfile@4.0.0?package-id=3bacfd0462c05813",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "jsonfile",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/jsonfile@4.0.0",
+      "type": "library",
+      "version": "4.0.0"
+    },
+    {
+      "bom-ref": "pkg:npm/keyv@4.5.3?package-id=5e0e66b9196bd712",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "keyv",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/keyv@4.5.3",
+      "type": "library",
+      "version": "4.5.3"
+    },
+    {
+      "bom-ref": "pkg:npm/lowercase-keys@2.0.0?package-id=22123c8e16135339",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "lowercase-keys",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/lowercase-keys@2.0.0",
+      "type": "library",
+      "version": "2.0.0"
+    },
+    {
+      "bom-ref": "pkg:npm/lru-cache@6.0.0?package-id=22a7a152783fcbfa",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ],
+      "name": "lru-cache",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/lru-cache@6.0.0",
+      "type": "library",
+      "version": "6.0.0"
+    },
+    {
+      "bom-ref": "pkg:pypi/markupsafe@2.0.1?package-id=c58da0acba0b51b5",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "markupsafe",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/python/requirements-dev.txt"
+        }
+      ],
+      "purl": "pkg:pypi/markupsafe@2.0.1",
+      "type": "library",
+      "version": "2.0.1"
+    },
+    {
+      "bom-ref": "pkg:npm/matcher@3.0.0?package-id=ddc962a64755c40d",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "matcher",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/matcher@3.0.0",
+      "type": "library",
+      "version": "3.0.0"
+    },
+    {
+      "bom-ref": "pkg:npm/mimic-response@1.0.1?package-id=0de3e80825e0b238",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "mimic-response",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/mimic-response@1.0.1",
+      "type": "library",
+      "version": "1.0.1"
+    },
+    {
+      "bom-ref": "pkg:npm/mimic-response@3.1.0?package-id=f91df446a1c9e11f",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "mimic-response",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/mimic-response@3.1.0",
+      "type": "library",
+      "version": "3.1.0"
+    },
+    {
+      "bom-ref": "pkg:npm/ms@2.1.2?package-id=af6584bdbc2385cb",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "ms",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/ms@2.1.2",
+      "type": "library",
+      "version": "2.1.2"
+    },
+    {
+      "bom-ref": "pkg:npm/normalize-url@6.1.0?package-id=c3ffa05f2991cab4",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "normalize-url",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/normalize-url@6.1.0",
+      "type": "library",
+      "version": "6.1.0"
+    },
+    {
+      "bom-ref": "pkg:npm/object-keys@1.1.1?package-id=20c730a2d3320ea3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "object-keys",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/object-keys@1.1.1",
+      "type": "library",
+      "version": "1.1.1"
+    },
+    {
+      "bom-ref": "pkg:npm/once@1.4.0?package-id=ca810498004b1f01",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ],
+      "name": "once",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/once@1.4.0",
+      "type": "library",
+      "version": "1.4.0"
+    },
+    {
+      "bom-ref": "pkg:npm/p-cancelable@2.1.1?package-id=a2e264001667bb03",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "p-cancelable",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/p-cancelable@2.1.1",
+      "type": "library",
+      "version": "2.1.1"
+    },
+    {
+      "bom-ref": "pkg:npm/pend@1.2.0?package-id=051a0c0094eb54d4",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "pend",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/pend@1.2.0",
+      "type": "library",
+      "version": "1.2.0"
+    },
+    {
+      "bom-ref": "pkg:npm/progress@2.0.3?package-id=3a38887e4f56561c",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "progress",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/progress@2.0.3",
+      "type": "library",
+      "version": "2.0.3"
+    },
+    {
+      "bom-ref": "pkg:npm/pump@3.0.0?package-id=c8a3c0469d2d64b0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "pump",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/pump@3.0.0",
+      "type": "library",
+      "version": "3.0.0"
+    },
+    {
+      "bom-ref": "pkg:pypi/pyjwt@2.1.0?package-id=ded2b199afebcf8d",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "pyjwt",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/python/requirements-dev.txt"
+        }
+      ],
+      "purl": "pkg:pypi/pyjwt@2.1.0",
+      "type": "library",
+      "version": "2.1.0"
+    },
+    {
+      "bom-ref": "pkg:npm/quick-lru@5.1.1?package-id=9dfeab1e0db82e8c",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "quick-lru",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/quick-lru@5.1.1",
+      "type": "library",
+      "version": "5.1.1"
+    },
+    {
+      "bom-ref": "pkg:pypi/requests@2.28.2?package-id=c7c2f6370c2fd54c",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "requests",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/python/requirements-dev.txt"
+        }
+      ],
+      "purl": "pkg:pypi/requests@2.28.2",
+      "type": "library",
+      "version": "2.28.2"
+    },
+    {
+      "bom-ref": "pkg:npm/resolve-alpn@1.2.1?package-id=faca9eb29f333daf",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "resolve-alpn",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/resolve-alpn@1.2.1",
+      "type": "library",
+      "version": "1.2.1"
+    },
+    {
+      "bom-ref": "pkg:npm/responselike@2.0.1?package-id=342903747a906282",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "responselike",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/responselike@2.0.1",
+      "type": "library",
+      "version": "2.0.1"
+    },
+    {
+      "bom-ref": "pkg:npm/roarr@2.15.4?package-id=ae78bbc412953a21",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "roarr",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/roarr@2.15.4",
+      "type": "library",
+      "version": "2.15.4"
+    },
+    {
+      "bom-ref": "pkg:npm/semver@6.3.1?package-id=15ac704f940a97fe",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ],
+      "name": "semver",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/semver@6.3.1",
+      "type": "library",
+      "version": "6.3.1"
+    },
+    {
+      "bom-ref": "pkg:npm/semver@7.5.4?package-id=783f9f50b859152c",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ],
+      "name": "semver",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/semver@7.5.4",
+      "type": "library",
+      "version": "7.5.4"
+    },
+    {
+      "bom-ref": "pkg:npm/semver-compare@1.0.0?package-id=7ff33df182891df8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "semver-compare",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/semver-compare@1.0.0",
+      "type": "library",
+      "version": "1.0.0"
+    },
+    {
+      "bom-ref": "pkg:npm/serialize-error@7.0.1?package-id=140c52253ed5372f",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "serialize-error",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/serialize-error@7.0.1",
+      "type": "library",
+      "version": "7.0.1"
+    },
+    {
+      "bom-ref": "pkg:npm/sprintf-js@1.1.3?package-id=32cce533707ca008",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "sprintf-js",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/sprintf-js@1.1.3",
+      "type": "library",
+      "version": "1.1.3"
+    },
+    {
+      "bom-ref": "pkg:npm/sumchecker@3.0.1?package-id=116798ff83250cad",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "sumchecker",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/sumchecker@3.0.1",
+      "type": "library",
+      "version": "3.0.1"
+    },
+    {
+      "bom-ref": "pkg:npm/type-fest@0.13.1?package-id=5e95fe3412ac596f",
+      "licenses": [
+        {
+          "license": {
+            "id": "CC0-1.0"
+          }
+        },
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "type-fest",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/type-fest@0.13.1",
+      "type": "library",
+      "version": "0.13.1"
+    },
+    {
+      "bom-ref": "pkg:npm/universalify@0.1.2?package-id=034cfcc5d53dd664",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "universalify",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/universalify@0.1.2",
+      "type": "library",
+      "version": "0.1.2"
+    },
+    {
+      "bom-ref": "pkg:pypi/urllib3@1.26.18?package-id=b04a5996a31bcf44",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "urllib3",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/python/requirements-dev.txt"
+        }
+      ],
+      "purl": "pkg:pypi/urllib3@1.26.18",
+      "type": "library",
+      "version": "1.26.18"
+    },
+    {
+      "bom-ref": "pkg:pypi/werkzeug@0.16.0?package-id=dfe73235e9490290",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "werkzeug",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/python/requirements-dev.txt"
+        }
+      ],
+      "purl": "pkg:pypi/werkzeug@0.16.0",
+      "type": "library",
+      "version": "0.16.0"
+    },
+    {
+      "bom-ref": "pkg:npm/wrappy@1.0.2?package-id=fda3f8bbf1b4eb57",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ],
+      "name": "wrappy",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/wrappy@1.0.2",
+      "type": "library",
+      "version": "1.0.2"
+    },
+    {
+      "bom-ref": "pkg:npm/yallist@4.0.0?package-id=cfd66558de5846bf",
+      "licenses": [
+        {
+          "license": {
+            "id": "BlueOak-1.0.0"
+          }
+        }
+      ],
+      "name": "yallist",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/yallist@4.0.0",
+      "type": "library",
+      "version": "4.0.0"
+    },
+    {
+      "bom-ref": "pkg:npm/yauzl@2.10.0?package-id=580926d42df94289",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "yauzl",
+      "properties": [
+        {
+          "name": "is-ai-dependency",
+          "value": "False"
+        },
+        {
+          "name": "location:file_path",
+          "value": "/package-lock.json"
+        }
+      ],
+      "purl": "pkg:npm/yauzl@2.10.0",
+      "type": "library",
+      "version": "2.10.0"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "BomRef.8210597469477744.0038225857964649945"
+    },
+    {
+      "ref": "pkg:npm/%40electron/get@2.0.3?package-id=f06ee67990db41ca"
+    },
+    {
+      "ref": "pkg:npm/%40sindresorhus/is@4.6.0?package-id=e6ed2c2850cc8587"
+    },
+    {
+      "ref": "pkg:npm/%40szmarczak/http-timer@4.0.6?package-id=2893bf5aeab986c5"
+    },
+    {
+      "ref": "pkg:npm/%40types/cacheable-request@6.0.3?package-id=810dbe058ecb766b"
+    },
+    {
+      "ref": "pkg:npm/%40types/http-cache-semantics@4.0.2?package-id=32c49fc3d745bd3b"
+    },
+    {
+      "ref": "pkg:npm/%40types/keyv@3.1.4?package-id=5d07817d8eae017a"
+    },
+    {
+      "ref": "pkg:npm/%40types/node@16.18.57?package-id=57fe059d57972423"
+    },
+    {
+      "ref": "pkg:npm/%40types/responselike@1.0.1?package-id=342d11becea1a4cd"
+    },
+    {
+      "ref": "pkg:npm/%40types/yauzl@2.10.1?package-id=8758e9686d722fc8"
+    },
+    {
+      "ref": "pkg:npm/boolean@3.2.0?package-id=d693200a0f9b1d51"
+    },
+    {
+      "ref": "pkg:npm/buffer-crc32@0.2.13?package-id=52e009233b77d161"
+    },
+    {
+      "ref": "pkg:npm/cacheable-lookup@5.0.4?package-id=3619721d24070e96"
+    },
+    {
+      "ref": "pkg:npm/cacheable-request@7.0.4?package-id=4185c05f85c00f09"
+    },
+    {
+      "ref": "pkg:npm/clone-response@1.0.3?package-id=0113223125ac9d90"
+    },
+    {
+      "ref": "pkg:npm/debug@4.3.4?package-id=a4e4575f9d22de8e"
+    },
+    {
+      "ref": "pkg:npm/decompress-response@6.0.0?package-id=b716747bc518e9e0"
+    },
+    {
+      "ref": "pkg:npm/defer-to-connect@2.0.1?package-id=6661987177afe50a"
+    },
+    {
+      "ref": "pkg:npm/define-data-property@1.1.0?package-id=85a5d1ea9c34bc72"
+    },
+    {
+      "ref": "pkg:npm/define-properties@1.2.1?package-id=309a39c729d9bea7"
+    },
+    {
+      "ref": "pkg:npm/detect-node@2.1.0?package-id=f797522ee761ce30"
+    },
+    {
+      "ref": "pkg:npm/electron-windows-sample@1.0.1?package-id=9880292b04138b7c"
+    },
+    {
+      "ref": "pkg:npm/electron@22.0.0?package-id=4cae2c8704bb834f"
+    },
+    {
+      "ref": "pkg:npm/end-of-stream@1.4.4?package-id=838baba6f6412a63"
+    },
+    {
+      "ref": "pkg:npm/env-paths@2.2.1?package-id=54a438563819563f"
+    },
+    {
+      "ref": "pkg:npm/es6-error@4.1.1?package-id=fecf9fc65149bd91"
+    },
+    {
+      "ref": "pkg:npm/escape-string-regexp@4.0.0?package-id=d430f62ef6caa676"
+    },
+    {
+      "ref": "pkg:npm/extract-zip@2.0.1?package-id=a9c4798828e0b148"
+    },
+    {
+      "ref": "pkg:npm/fd-slicer@1.1.0?package-id=891e3fd734105d0c"
+    },
+    {
+      "ref": "pkg:npm/fs-extra@8.1.0?package-id=622743c65ca1d2a4"
+    },
+    {
+      "ref": "pkg:npm/function-bind@1.1.1?package-id=6f812fcadf4a8fdf"
+    },
+    {
+      "ref": "pkg:npm/get-intrinsic@1.2.1?package-id=e404acc8ad8d3ce8"
+    },
+    {
+      "ref": "pkg:npm/get-stream@5.2.0?package-id=c9b444aa79445317"
+    },
+    {
+      "ref": "pkg:npm/global-agent@3.0.0?package-id=df34d6475d9e8a09"
+    },
+    {
+      "ref": "pkg:npm/globalthis@1.0.3?package-id=701fd7eda3a9a897"
+    },
+    {
+      "ref": "pkg:npm/gopd@1.0.1?package-id=7c7395cd689faec8"
+    },
+    {
+      "ref": "pkg:npm/got@11.8.6?package-id=def8ef3e27eddaaa"
+    },
+    {
+      "ref": "pkg:npm/graceful-fs@4.2.11?package-id=c7ab0ba6b2def196"
+    },
+    {
+      "ref": "pkg:npm/has-property-descriptors@1.0.0?package-id=0e683007dc167d92"
+    },
+    {
+      "ref": "pkg:npm/has-proto@1.0.1?package-id=ba2779a65110f437"
+    },
+    {
+      "ref": "pkg:npm/has-symbols@1.0.3?package-id=b986f0cf42eefe81"
+    },
+    {
+      "ref": "pkg:npm/has@1.0.4?package-id=fe52522b8f3e06be"
+    },
+    {
+      "ref": "pkg:npm/http-cache-semantics@4.1.1?package-id=3850a256cf11875b"
+    },
+    {
+      "ref": "pkg:npm/http2-wrapper@1.0.3?package-id=4f8cc2a13f1c6a66"
+    },
+    {
+      "ref": "pkg:npm/json-buffer@3.0.1?package-id=20772748bf5fcf3c"
+    },
+    {
+      "ref": "pkg:npm/json-stringify-safe@5.0.1?package-id=ac838405b3ad0466"
+    },
+    {
+      "ref": "pkg:npm/jsonfile@4.0.0?package-id=3bacfd0462c05813"
+    },
+    {
+      "ref": "pkg:npm/keyv@4.5.3?package-id=5e0e66b9196bd712"
+    },
+    {
+      "ref": "pkg:npm/lowercase-keys@2.0.0?package-id=22123c8e16135339"
+    },
+    {
+      "ref": "pkg:npm/lru-cache@6.0.0?package-id=22a7a152783fcbfa"
+    },
+    {
+      "ref": "pkg:npm/matcher@3.0.0?package-id=ddc962a64755c40d"
+    },
+    {
+      "ref": "pkg:npm/mimic-response@1.0.1?package-id=0de3e80825e0b238"
+    },
+    {
+      "ref": "pkg:npm/mimic-response@3.1.0?package-id=f91df446a1c9e11f"
+    },
+    {
+      "ref": "pkg:npm/ms@2.1.2?package-id=af6584bdbc2385cb"
+    },
+    {
+      "ref": "pkg:npm/normalize-url@6.1.0?package-id=c3ffa05f2991cab4"
+    },
+    {
+      "ref": "pkg:npm/object-keys@1.1.1?package-id=20c730a2d3320ea3"
+    },
+    {
+      "ref": "pkg:npm/once@1.4.0?package-id=ca810498004b1f01"
+    },
+    {
+      "ref": "pkg:npm/p-cancelable@2.1.1?package-id=a2e264001667bb03"
+    },
+    {
+      "ref": "pkg:npm/pend@1.2.0?package-id=051a0c0094eb54d4"
+    },
+    {
+      "ref": "pkg:npm/progress@2.0.3?package-id=3a38887e4f56561c"
+    },
+    {
+      "ref": "pkg:npm/pump@3.0.0?package-id=c8a3c0469d2d64b0"
+    },
+    {
+      "ref": "pkg:npm/quick-lru@5.1.1?package-id=9dfeab1e0db82e8c"
+    },
+    {
+      "ref": "pkg:npm/resolve-alpn@1.2.1?package-id=faca9eb29f333daf"
+    },
+    {
+      "ref": "pkg:npm/responselike@2.0.1?package-id=342903747a906282"
+    },
+    {
+      "ref": "pkg:npm/roarr@2.15.4?package-id=ae78bbc412953a21"
+    },
+    {
+      "ref": "pkg:npm/semver-compare@1.0.0?package-id=7ff33df182891df8"
+    },
+    {
+      "ref": "pkg:npm/semver@6.3.1?package-id=15ac704f940a97fe"
+    },
+    {
+      "ref": "pkg:npm/semver@7.5.4?package-id=783f9f50b859152c"
+    },
+    {
+      "ref": "pkg:npm/serialize-error@7.0.1?package-id=140c52253ed5372f"
+    },
+    {
+      "ref": "pkg:npm/sprintf-js@1.1.3?package-id=32cce533707ca008"
+    },
+    {
+      "ref": "pkg:npm/sumchecker@3.0.1?package-id=116798ff83250cad"
+    },
+    {
+      "ref": "pkg:npm/type-fest@0.13.1?package-id=5e95fe3412ac596f"
+    },
+    {
+      "ref": "pkg:npm/universalify@0.1.2?package-id=034cfcc5d53dd664"
+    },
+    {
+      "ref": "pkg:npm/wrappy@1.0.2?package-id=fda3f8bbf1b4eb57"
+    },
+    {
+      "ref": "pkg:npm/yallist@4.0.0?package-id=cfd66558de5846bf"
+    },
+    {
+      "ref": "pkg:npm/yauzl@2.10.0?package-id=580926d42df94289"
+    },
+    {
+      "ref": "pkg:pypi/certifi@2022.12.7?package-id=18e0340d0d92acb1"
+    },
+    {
+      "ref": "pkg:pypi/charset-normalizer@3.1.0?package-id=e4297d45ff98e259"
+    },
+    {
+      "ref": "pkg:pypi/click@7.1.2?package-id=e18988236758afd5"
+    },
+    {
+      "ref": "pkg:pypi/falcon@3.1.3?package-id=c01dc78f74e77f9b"
+    },
+    {
+      "ref": "pkg:pypi/flask@1.1.4?package-id=856db7161bab90a2"
+    },
+    {
+      "ref": "pkg:pypi/idna@3.4?package-id=05edb82bcadf4390"
+    },
+    {
+      "ref": "pkg:pypi/itsdangerous@1.1.0?package-id=7b6e90884e68b360"
+    },
+    {
+      "ref": "pkg:pypi/jinja2@2.11.3?package-id=c090bd781457aa68"
+    },
+    {
+      "ref": "pkg:pypi/markupsafe@2.0.1?package-id=c58da0acba0b51b5"
+    },
+    {
+      "ref": "pkg:pypi/pyjwt@2.1.0?package-id=ded2b199afebcf8d"
+    },
+    {
+      "ref": "pkg:pypi/requests@2.28.2?package-id=c7c2f6370c2fd54c"
+    },
+    {
+      "ref": "pkg:pypi/urllib3@1.26.18?package-id=b04a5996a31bcf44"
+    },
+    {
+      "ref": "pkg:pypi/werkzeug@0.16.0?package-id=dfe73235e9490290"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "bom-ref": "BomRef.8210597469477744.0038225857964649945",
+      "name": "test-dt-sast-dev-github-integration",
+      "publisher": "datatheorem",
+      "type": "application"
+    },
+    "timestamp": "2026-11-26T16:09:40.090795+00:00",
+    "tools": [
+      {
+        "name": "Data Theorem Analyzer Engine",
+        "vendor": "Data Theorem"
+      }
+    ]
+  },
+  "serialNumber": "urn:uuid:95c95f7f-741e-4a16-a028-125c8779351b",
+  "version": 1,
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6"
+}

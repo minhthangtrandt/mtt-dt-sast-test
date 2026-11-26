@@ -1,0 +1,12 @@
+info:
+  title: 'javad DT SAST: Bitbucket APIs'
+  version: ''
+openapi: 3.0.2
+paths:
+  /app_descriptor:
+    get:
+      responses:
+        '200':
+          description: successful response
+servers:
+- url: https://javad.api.securetheorem.com/apis/sast/bitbucket/v1

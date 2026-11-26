@@ -1,0 +1,6 @@
+disable_sast_scans_on_branches:  
+  - config-testing
+  - new-checks-demo
+rule_packs:
+  - STANDARD
+  - CRITICAL

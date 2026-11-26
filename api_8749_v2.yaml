@@ -1,0 +1,12 @@
+#%RAML 2.0
+title: "API-8749- DT SAST: Bitbucket APIs"
+version: ""
+baseUri: "https://api.securetheorem.com/apis/sast/bitbucket/v1"
+mediaType: "application/json"
+
+/app_8749_v2_raml_descriptor:
+  get:
+    description: successful response
+    responses:
+      200:
+        description: successful response
