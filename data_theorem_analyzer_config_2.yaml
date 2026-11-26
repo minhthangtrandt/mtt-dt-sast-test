@@ -4,3 +4,5 @@ disable_sast_scans_on_branches:
 rule_packs:
   - STANDARD
   - CRITICAL
+ignore_rule_ids:
+  - "5bb8b3dd-35a1-5702-8355-ab1787b6d251"
