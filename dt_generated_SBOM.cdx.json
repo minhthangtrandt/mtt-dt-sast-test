@@ -315,7 +315,7 @@
   ],
   "dependencies": [
     {
-      "ref": "BomRef.8131931922642491.688958304412485"
+      "ref": "BomRef.4763449476409243.7640444730615064"
     },
     {
       "ref": "pkg:pypi/certifi@2022.12.7?package-id=18e0340d0d92acb1"
@@ -359,12 +359,12 @@
   ],
   "metadata": {
     "component": {
-      "bom-ref": "BomRef.8131931922642491.688958304412485",
+      "bom-ref": "BomRef.4763449476409243.7640444730615064",
       "name": "mtt-dt-sast-test",
       "publisher": "minhthangtrandt",
       "type": "application"
     },
-    "timestamp": "2026-12-03T10:17:22.300672+00:00",
+    "timestamp": "2026-12-03T10:29:50.994858+00:00",
     "tools": [
       {
         "name": "Data Theorem Analyzer Engine",
@@ -372,7 +372,7 @@
       }
     ]
   },
-  "serialNumber": "urn:uuid:56e9093b-f147-49ef-bb9f-52dab6067783",
+  "serialNumber": "urn:uuid:3592895d-a590-4883-a975-43d4661bd91f",
   "version": 1,
   "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
   "bomFormat": "CycloneDX",
