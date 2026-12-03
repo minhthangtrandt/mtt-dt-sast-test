@@ -1,0 +1,7 @@
+disable_sast_scans_on_branches:  
+  - config-testing
+  - new-checks-demo
+rule_packs:
+  - ALL
+ignore_issue_ids:
+  - "0e3cb37a-1029-bed5-a93f-11b5369a1fd2"
