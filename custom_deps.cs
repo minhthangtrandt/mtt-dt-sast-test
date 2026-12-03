@@ -1,1 +1,0 @@
-compressionFormat = AudioCompressionFormat.Vorbis;
